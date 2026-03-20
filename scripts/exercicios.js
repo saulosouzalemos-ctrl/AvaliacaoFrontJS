@@ -27,7 +27,6 @@ const buttonexercicio7 = document.getElementById("exercício7")
             alert("O numero é zero")
         }
     }
-    const buttonexercicio12 = document.getElementById("exercício7")
+    const buttonexercicio12 = document.getElementById("exercício12")
  buttonexercicio12.addEventListener('click', () => {exercicio12 () } )
 
- 
